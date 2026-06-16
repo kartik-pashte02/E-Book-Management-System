@@ -1,0 +1,12 @@
+bg-primary {
+	 background-color:#0080ff;
+}
+
+.navbar .nav-item:hover .nav-link{
+	background-color: white;
+	color: black;
+	border-radius:15px;
+}
+h2{
+	color:white;
+}
